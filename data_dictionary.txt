@@ -1,0 +1,31 @@
+Field Name: timestamp
+Type: String
+Example: 2026-07-20T14:23:45Z
+
+Field Name: source_ip
+Type: String
+Example: 192.168.1.100
+
+Field Name: event_type
+Type: String
+Example: FIREWALL
+
+Field Name: user
+Type: String
+Example: alice
+
+Field Name: action
+Type: String
+Example: ALLOW
+
+Field Name: target
+Type: String
+Example: 10.0.0.50
+
+Field Name: bytes
+Type: Integer
+Example: 15234
+
+Field Name: status
+Type: String
+Example: VALID

@@ -1,0 +1,42 @@
+[
+    {
+        "timestamp": "2026-07-20T14:23:45Z",
+        "source_ip": "192.168.1.100",
+        "event_type": "FIREWALL",
+        "user": "SYSTEM",
+        "action": "ALLOW",
+        "target": "10.0.0.50",
+        "bytes": 15234,
+        "status": "VALID"
+    },
+    {
+        "timestamp": "2026-07-20T14:23:45Z",
+        "source_ip": "192.168.1.100",
+        "event_type": "AUTH",
+        "user": "alice",
+        "action": "SUCCESS",
+        "target": "auth-server",
+        "bytes": 0,
+        "status": "VALID"
+    },
+    {
+        "timestamp": "2026-07-20T14:23:45Z",
+        "source_ip": "192.168.1.100",
+        "event_type": "DNS",
+        "user": "SYSTEM",
+        "action": "QUERY",
+        "target": "malicious.example.com",
+        "bytes": 0,
+        "status": "FLAGGED"
+    },
+    {
+        "timestamp": "2026-07-20T14:23:45Z",
+        "source_ip": "UNKNOWN",
+        "event_type": "FILE",
+        "user": "bob",
+        "action": "READ",
+        "target": "/etc/passwd",
+        "bytes": 0,
+        "status": "VALID"
+    }
+]
